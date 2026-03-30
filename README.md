@@ -2,6 +2,7 @@
 
 ## Student Details
 Name: Vedika Patel
+
 Registration Number: 24BEY10180
 
 ## Chosen Software
